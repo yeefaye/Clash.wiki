@@ -74,7 +74,7 @@ subconverteREADME:  地址
 foss和premium的区别：地址
 (https://github.com/Dreamacro/clash/wiki/premium-core-features)
 
-# 相关频道：
+# 相关频道/群组：
 
 Clash for Windows：链接(https://t.me/fndroid_news)
 
