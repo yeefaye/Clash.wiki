@@ -1,4 +1,4 @@
-各平台软件，规则， 文档下载地址：
+# 各平台软件，规则， 文档下载地址：
 - win，安卓具体版本区别说明：点击查看
 
  (https://t.me/Clashclient/428010)Dreamacro/clash：
